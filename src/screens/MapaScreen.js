@@ -226,7 +226,7 @@ export default function MapaScreen({ navigation }) {
               <>
                 <TextInput
                   style={styles.input}
-                  placeholder="Nome do local (ex: Marco Zero)"
+                  placeholder="Nome do local"
                   value={titulo}
                   onChangeText={setTitulo}
                 />
