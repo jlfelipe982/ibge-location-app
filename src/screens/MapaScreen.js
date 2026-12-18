@@ -239,14 +239,14 @@ export default function MapaScreen({ navigation }) {
                 />
 
                 <Text style={styles.coordsText}>
-                  📍 {dadosGeograficos.bairro}, {dadosGeograficos.municipio} -{' '}
+                  {dadosGeograficos.bairro}, {dadosGeograficos.municipio} -{' '}
                   {dadosGeograficos.uf} | Lat: {dadosGeograficos.latitude.toFixed(4)}, Long:{' '}
                   {dadosGeograficos.longitude.toFixed(4)}
                 </Text>
 
                 {/* Caixa com os dados retornados da API do IBGE */}
                 <View style={styles.ibgeBox}>
-                  <Text style={styles.ibgeLabel}>🌐 DADOS OFICIAIS IBGE:</Text>
+                  <Text style={styles.ibgeLabel}>DADOS OFICIAIS IBGE:</Text>
                   <Text style={styles.ibgeInfo}>
                     Código: {dadosGeograficos.codigoIbge} | Microrregião:{' '}
                     {dadosGeograficos.microrregiao} | Mesorregião:{' '}
@@ -261,7 +261,7 @@ export default function MapaScreen({ navigation }) {
                     disabled={salvando}
                   >
                     <Text style={styles.btnSalvarText}>
-                      {salvando ? 'Salvando...' : 'Salvar Local (POST)'}
+                      {salvando ? 'Salvando...' : 'Salvar Local'}
                     </Text>
                   </TouchableOpacity>
 
@@ -285,7 +285,7 @@ export default function MapaScreen({ navigation }) {
           onPress={() => navigation.navigate('LocaisSalvos')}
         >
           <Text style={styles.btnVerSalvosText}>
-            🔖 Ver Locais Salvos ({locaisSalvos.length})
+            Ver Locais Salvos ({locaisSalvos.length})
           </Text>
         </TouchableOpacity>
       </View>
