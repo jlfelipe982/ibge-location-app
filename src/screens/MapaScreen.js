@@ -159,7 +159,7 @@ export default function MapaScreen({ navigation }) {
     >
       {/* Cabeçalho */}
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Recife Explorer</Text>
+        <Text style={styles.headerTitle}>Brasil Explorer</Text>
         <Text style={styles.headerSubtitle}>
           Toque no mapa para marcar um destino futuro
         </Text>
