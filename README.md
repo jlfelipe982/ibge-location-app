@@ -1,4 +1,4 @@
-# IBGE Location App
+# Brasil Explorer
 
 Aplicativo mobile desenvolvido em React Native com Expo para marcação de destinos em mapa interativo, rastreamento de localização via GPS e consulta de dados territoriais oficiais por meio da API de Localidades do IBGE. Todos os registros são persistidos no backend `ibge-location-api` com operações completas de cadastro, listagem, edição e exclusão.
 
